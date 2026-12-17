@@ -1,0 +1,12 @@
+{
+  "experiment": "Colosseum two-choice place preference",
+  "_comment": "Loading: Verona's physical lane 0 holds the control, Flavium's holds the test genotype; lanes alternate from there. Change lane0_genotype if you load an arena the other way round.",
+  "n_lanes": 16,
+  "mm_per_pixel": 0.056,
+  "lights_off_min": 60.0,
+  "genotypes": { "control": "ctrl", "test": "NPF" },
+  "arenas": {
+    "Ver":  { "label": "Verona",  "lane0_genotype": "ctrl", "marker": "o" },
+    "Flav": { "label": "Flavium", "lane0_genotype": "NPF",  "marker": "^" }
+  }
+}

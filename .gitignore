@@ -1,0 +1,21 @@
+# analysis outputs - regenerate them from the data, do not version them
+results/
+*.png
+*.pdf
+PlacePref_*.csv
+
+# raw tracker data - far too large for git; keep it on the lab store
+*_Data_*.csv
+*.xlsx
+data/
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# os
+.DS_Store
+Thumbs.db
